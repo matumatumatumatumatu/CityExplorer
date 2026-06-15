@@ -1,0 +1,81 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+	<xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+		<xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
+		<xsd:element name="root" msdata:IsDataSet="true">
+			<xsd:complexType>
+				<xsd:choice maxOccurs="unbounded">
+					<xsd:element name="metadata">
+						<xsd:complexType>
+							<xsd:sequence>
+								<xsd:element name="value" type="xsd:string" minOccurs="0" />
+							</xsd:sequence>
+							<xsd:attribute name="name" use="required" type="xsd:string" />
+							<xsd:attribute name="type" type="xsd:string" />
+							<xsd:attribute name="mimetype" type="xsd:string" />
+							<xsd:attribute ref="xml:space" />
+						</xsd:complexType>
+					</xsd:element>
+					<xsd:element name="assembly">
+						<xsd:complexType>
+							<xsd:attribute name="alias" type="xsd:string" />
+							<xsd:attribute name="name" type="xsd:string" />
+						</xsd:complexType>
+					</xsd:element>
+					<xsd:element name="data">
+						<xsd:complexType>
+							<xsd:sequence>
+								<xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+								<xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+							</xsd:sequence>
+							<xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1" />
+							<xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+							<xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+							<xsd:attribute ref="xml:space" />
+						</xsd:complexType>
+					</xsd:element>
+					<xsd:element name="resheader">
+						<xsd:complexType>
+							<xsd:sequence>
+								<xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+							</xsd:sequence>
+							<xsd:attribute name="name" type="xsd:string" use="required" />
+						</xsd:complexType>
+					</xsd:element>
+				</xsd:choice>
+			</xsd:complexType>
+		</xsd:element>
+	</xsd:schema>
+	<resheader name="resmimetype">
+		<value>text/microsoft-resx</value>
+	</resheader>
+	<resheader name="version">
+		<value>2.0</value>
+	</resheader>
+	<resheader name="reader">
+		<value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+	</resheader>
+	<resheader name="writer">
+		<value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+	</resheader>
+	<data name="ExploreTab" xml:space="preserve"><value>Обзор</value></data>
+	<data name="FavoritesTab" xml:space="preserve"><value>Избранное</value></data>
+	<data name="SettingsTab" xml:space="preserve"><value>Настройки</value></data>
+	<data name="ExploreTitle" xml:space="preserve"><value>Откройте Таллинн</value></data>
+	<data name="FavoritesTitle" xml:space="preserve"><value>Моё избранное</value></data>
+	<data name="SettingsTitle" xml:space="preserve"><value>Настройки</value></data>
+	<data name="CatHistory" xml:space="preserve"><value>История</value></data>
+	<data name="CatParks" xml:space="preserve"><value>Парки</value></data>
+	<data name="CatFood" xml:space="preserve"><value>Еда</value></data>
+	<data name="AddToFavorites" xml:space="preserve"><value>В избранное</value></data>
+	<data name="Delete" xml:space="preserve"><value>Удалить</value></data>
+	<data name="Close" xml:space="preserve"><value>Закрыть</value></data>
+	<data name="EmptyFavorites" xml:space="preserve"><value>У вас пока нет избранного. Добавьте на вкладке «Обзор»!</value></data>
+	<data name="CategoryHint" xml:space="preserve"><value>Выберите категорию</value></data>
+	<data name="AddedToFavorites" xml:space="preserve"><value>Добавлено в избранное!</value></data>
+	<data name="AlreadyFavorite" xml:space="preserve"><value>Это место уже в избранном.</value></data>
+	<data name="LanguageLabel" xml:space="preserve"><value>Язык</value></data>
+	<data name="ThemeLabel" xml:space="preserve"><value>Тема приложения</value></data>
+	<data name="LightTheme" xml:space="preserve"><value>Светлая тема</value></data>
+	<data name="DarkTheme" xml:space="preserve"><value>Тёмная тема</value></data>
+</root>

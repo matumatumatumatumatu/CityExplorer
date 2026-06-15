@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             xmlns:loc="clr-namespace:CityExplorer.Localization"
+             xmlns:models="clr-namespace:CityExplorer.Models"
+             x:Class="CityExplorer.Views.FavoritesPage"
+             x:Name="FavoritesPageRef"
+             Title="{loc:Translate FavoritesTab}">
+
+    <Grid Padding="12" RowDefinitions="Auto,*">
+
+        <Label Grid.Row="0"
+               Text="{loc:Translate FavoritesTitle}"
+               FontSize="26" FontAttributes="Italic"
+               HorizontalOptions="Center" Margin="0,4,0,12" />
+
+        <CollectionView Grid.Row="1" ItemsSource="{Binding Favorites}">
+            <CollectionView.EmptyView>
+                <Label Text="{loc:Translate EmptyFavorites}"
+                       FontSize="15" TextColor="Gray"
+                       HorizontalTextAlignment="Center"
+                       VerticalOptions="Center" Padding="30" />
+            </CollectionView.EmptyView>
+            <CollectionView.ItemTemplate>
+                <DataTemplate x:DataType="models:Place">
+                    <SwipeView>
+                        <SwipeView.RightItems>
+                            <SwipeItems>
+                                <SwipeItem Text="{loc:Translate Delete}"
+                                           BackgroundColor="HotPink"
+                                           Command="{Binding BindingContext.DeleteCommand, Source={x:Reference FavoritesPageRef}}"
+                                           CommandParameter="{Binding .}" />
+                            </SwipeItems>
+                        </SwipeView.RightItems>
+                        <Grid Padding="8" ColumnDefinitions="80,*" ColumnSpacing="12">
+                            <Border Grid.Column="0" StrokeShape="RoundRectangle 10"
+                                    WidthRequest="80" HeightRequest="80">
+                                <Image Source="{Binding ImageUrl}" Aspect="AspectFill" />
+                            </Border>
+                            <VerticalStackLayout Grid.Column="1" VerticalOptions="Center">
+                                <Label Text="{Binding Name}"
+                                       FontSize="18" FontAttributes="Italic" />
+                                <Label Text="{Binding ShortDescription}"
+                                       FontSize="13" TextColor="Gray" />
+                                <Label Text="{Binding CategoryEmoji}" FontSize="16" />
+                            </VerticalStackLayout>
+                        </Grid>
+                    </SwipeView>
+                </DataTemplate>
+            </CollectionView.ItemTemplate>
+        </CollectionView>
+    </Grid>
+</ContentPage>
